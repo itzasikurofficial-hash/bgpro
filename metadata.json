@@ -1,0 +1,6 @@
+{
+  "name": "Evergreen BG Studio Pro",
+  "description": "100% procedural, non-AI studio for seamless Backdrop Studio walls and Christmas Snowfall scenes with anti-duplicate fingerprinting, batch synthesis, and 4MP+ JPG export.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
